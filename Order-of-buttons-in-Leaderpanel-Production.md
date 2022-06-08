@@ -4,6 +4,7 @@ Leaderpanel production:
     - same priority => ???
       - refinery (1) > reactor (1)
       - hellion (66) > hellbat (66)
+      - => # in data module seems to work
 - Upgrades
   - ???
 
