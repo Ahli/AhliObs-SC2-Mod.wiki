@@ -45,4 +45,5 @@ Order:
 Upgrades:
 - 0: shipPlating, drillingClaws, smartServos, shipWeapons, magFieldAcc, AdvancedBallistics, rapidReignition, enhancedShockwave, hyperflightRotors, combatShield, vehicleWeapons, personalCloaking, corvidReactor, cloakingField, infernalPreIgniter, concussiveShells, stimpack, infantryArmor, 
 infantryWeapons, neoSteelArmor, hiSecAutoTracking, weaponsRefit
-  - ??? seems random, but this is the order...
+  - this might be wrong
+  - the order is different when the "..." appears when you have more than 18 production items
